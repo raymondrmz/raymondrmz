@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Raymond Ramirez
 
-<!--
-**raymondrmz/raymondrmz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at The University of Texas at Dallas, graduating in May 2028.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interested in software engineering, backend development, and systems programming.
+- Seeking Summer and Fall 2027 internship opportunities.
+- Building practical software engineering experience through independent projects.
+
+## Technical Skills
+
+- **Languages:** Java, C, C++, Python
+- **Tools:** Git, Linux, IntelliJ IDEA, Vim
+- **Concepts:** Data Structures and Algorithms, Object-Oriented Programming, Multithreading, IPC, TCP/IP Socket Programming
+
+## Selected Academic Projects
+
+- Location Indexing and Performance Benchmarking
+- Custom UNIX Shell
+- Multithreaded Instant Messenger
+- TCP Number Guessing Server
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/raymondrmz/)
+- [Professional Email](mailto:raymondsramirez@pm.me)
